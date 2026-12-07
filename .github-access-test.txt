@@ -1,1 +1,1 @@
-Temporary GitHub connector read/write test. Do not merge.
+Temporary GitHub connector read/write/update test. Do not merge.
